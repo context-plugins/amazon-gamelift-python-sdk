@@ -1,0 +1,21 @@
+from __future__ import annotations
+
+from dataclasses import dataclass
+from typing import Final, TypeAlias
+
+from ..core import ErrorMapper, RawError
+
+StopMatchmakingErrorBody: TypeAlias = RawError
+
+
+@dataclass(frozen=True, slots=True)
+class _StopMatchmakingError:
+    def map(self, status_code: int, content: bytes) -> StopMatchmakingErrorBody:
+        match status_code:
+            case 400 | 500:
+                return RawError(status_code, content)
+            case _:
+                return RawError(status_code, content)
+
+
+stop_matchmaking_error_mapper: Final[ErrorMapper[StopMatchmakingErrorBody]] = _StopMatchmakingError()

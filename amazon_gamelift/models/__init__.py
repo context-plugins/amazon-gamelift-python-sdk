@@ -1,0 +1,1379 @@
+from . import enums
+from .accept_match_input import AcceptMatchInput, AcceptMatchInputDict
+from .access_denied_exception import AccessDeniedException, AccessDeniedExceptionDict
+from .access_denied_exception_error import AccessDeniedExceptionError, AccessDeniedExceptionErrorDict
+from .add_stream_group_locations_output import AddStreamGroupLocationsOutput, AddStreamGroupLocationsOutputDict
+from .alias import Alias, AliasDict
+from .anywhere_configuration import AnywhereConfiguration, AnywhereConfigurationDict
+from .application_summary import ApplicationSummary, ApplicationSummaryDict
+from .applications_request import ApplicationsRequest, ApplicationsRequestDict
+from .applications_request_update_application import (
+    ApplicationsRequestUpdateApplication,
+    ApplicationsRequestUpdateApplicationDict,
+)
+from .associate_applications_output import AssociateApplicationsOutput, AssociateApplicationsOutputDict
+from .attribute_value import AttributeValue, AttributeValueDict
+from .aws_credentials import AwsCredentials, AwsCredentialsDict
+from .build import Build, BuildDict
+from .certificate_configuration import CertificateConfiguration, CertificateConfigurationDict
+from .claim_filter_option import ClaimFilterOption, ClaimFilterOptionDict
+from .claim_game_server_input import ClaimGameServerInput, ClaimGameServerInputDict
+from .claim_game_server_output import ClaimGameServerOutput, ClaimGameServerOutputDict
+from .compute import Compute, ComputeDict
+from .conflict_exception import ConflictException, ConflictExceptionDict
+from .conflict_exception_error import ConflictExceptionError, ConflictExceptionErrorDict
+from .connection_port_range import ConnectionPortRange, ConnectionPortRangeDict
+from .container_attribute import ContainerAttribute, ContainerAttributeDict
+from .container_dependency import ContainerDependency, ContainerDependencyDict
+from .container_environment import ContainerEnvironment, ContainerEnvironmentDict
+from .container_fleet import ContainerFleet, ContainerFleetDict
+from .container_fleet_location_attributes import ContainerFleetLocationAttributes, ContainerFleetLocationAttributesDict
+from .container_group_definition import ContainerGroupDefinition, ContainerGroupDefinitionDict
+from .container_group_definition_amazon_game_lift_operations_api import (
+    ContainerGroupDefinitionAmazonGameLiftOperationsApi,
+    ContainerGroupDefinitionAmazonGameLiftOperationsApiDict,
+)
+from .container_group_port_mapping import ContainerGroupPortMapping, ContainerGroupPortMappingDict
+from .container_health_check import ContainerHealthCheck, ContainerHealthCheckDict
+from .container_identifier import ContainerIdentifier, ContainerIdentifierDict
+from .container_mount_point import ContainerMountPoint, ContainerMountPointDict
+from .container_port_configuration import ContainerPortConfiguration, ContainerPortConfigurationDict
+from .container_port_mapping import ContainerPortMapping, ContainerPortMappingDict
+from .container_port_range import ContainerPortRange, ContainerPortRangeDict
+from .create_alias_input import CreateAliasInput, CreateAliasInputDict
+from .create_alias_output import CreateAliasOutput, CreateAliasOutputDict
+from .create_application_output import CreateApplicationOutput, CreateApplicationOutputDict
+from .create_build_input import CreateBuildInput, CreateBuildInputDict
+from .create_build_output import CreateBuildOutput, CreateBuildOutputDict
+from .create_container_fleet_input import CreateContainerFleetInput, CreateContainerFleetInputDict
+from .create_container_fleet_output import CreateContainerFleetOutput, CreateContainerFleetOutputDict
+from .create_container_group_definition_input import (
+    CreateContainerGroupDefinitionInput,
+    CreateContainerGroupDefinitionInputDict,
+)
+from .create_container_group_definition_output import (
+    CreateContainerGroupDefinitionOutput,
+    CreateContainerGroupDefinitionOutputDict,
+)
+from .create_fleet_input import CreateFleetInput, CreateFleetInputDict
+from .create_fleet_locations_input import CreateFleetLocationsInput, CreateFleetLocationsInputDict
+from .create_fleet_locations_output import CreateFleetLocationsOutput, CreateFleetLocationsOutputDict
+from .create_fleet_output import CreateFleetOutput, CreateFleetOutputDict
+from .create_game_server_group_input import CreateGameServerGroupInput, CreateGameServerGroupInputDict
+from .create_game_server_group_output import CreateGameServerGroupOutput, CreateGameServerGroupOutputDict
+from .create_game_session_input import CreateGameSessionInput, CreateGameSessionInputDict
+from .create_game_session_output import CreateGameSessionOutput, CreateGameSessionOutputDict
+from .create_game_session_queue_input import CreateGameSessionQueueInput, CreateGameSessionQueueInputDict
+from .create_game_session_queue_output import CreateGameSessionQueueOutput, CreateGameSessionQueueOutputDict
+from .create_location_input import CreateLocationInput, CreateLocationInputDict
+from .create_location_output import CreateLocationOutput, CreateLocationOutputDict
+from .create_matchmaking_configuration_input import (
+    CreateMatchmakingConfigurationInput,
+    CreateMatchmakingConfigurationInputDict,
+)
+from .create_matchmaking_configuration_output import (
+    CreateMatchmakingConfigurationOutput,
+    CreateMatchmakingConfigurationOutputDict,
+)
+from .create_matchmaking_rule_set_input import CreateMatchmakingRuleSetInput, CreateMatchmakingRuleSetInputDict
+from .create_matchmaking_rule_set_output import CreateMatchmakingRuleSetOutput, CreateMatchmakingRuleSetOutputDict
+from .create_player_session_input import CreatePlayerSessionInput, CreatePlayerSessionInputDict
+from .create_player_session_output import CreatePlayerSessionOutput, CreatePlayerSessionOutputDict
+from .create_player_sessions_input import CreatePlayerSessionsInput, CreatePlayerSessionsInputDict
+from .create_player_sessions_output import CreatePlayerSessionsOutput, CreatePlayerSessionsOutputDict
+from .create_script_input import CreateScriptInput, CreateScriptInputDict
+from .create_script_output import CreateScriptOutput, CreateScriptOutputDict
+from .create_stream_group_output import CreateStreamGroupOutput, CreateStreamGroupOutputDict
+from .create_stream_session_admin_shell_output import (
+    CreateStreamSessionAdminShellOutput,
+    CreateStreamSessionAdminShellOutputDict,
+)
+from .create_stream_session_connection_output import (
+    CreateStreamSessionConnectionOutput,
+    CreateStreamSessionConnectionOutputDict,
+)
+from .create_stream_url_output import CreateStreamUrlOutput, CreateStreamUrlOutputDict
+from .create_vpc_peering_authorization_input import (
+    CreateVpcPeeringAuthorizationInput,
+    CreateVpcPeeringAuthorizationInputDict,
+)
+from .create_vpc_peering_authorization_output import (
+    CreateVpcPeeringAuthorizationOutput,
+    CreateVpcPeeringAuthorizationOutputDict,
+)
+from .create_vpc_peering_connection_input import CreateVpcPeeringConnectionInput, CreateVpcPeeringConnectionInputDict
+from .default_application import DefaultApplication, DefaultApplicationDict
+from .delete_alias_input import DeleteAliasInput, DeleteAliasInputDict
+from .delete_build_input import DeleteBuildInput, DeleteBuildInputDict
+from .delete_container_fleet_input import DeleteContainerFleetInput, DeleteContainerFleetInputDict
+from .delete_container_group_definition_input import (
+    DeleteContainerGroupDefinitionInput,
+    DeleteContainerGroupDefinitionInputDict,
+)
+from .delete_fleet_input import DeleteFleetInput, DeleteFleetInputDict
+from .delete_fleet_locations_input import DeleteFleetLocationsInput, DeleteFleetLocationsInputDict
+from .delete_fleet_locations_output import DeleteFleetLocationsOutput, DeleteFleetLocationsOutputDict
+from .delete_game_server_group_input import DeleteGameServerGroupInput, DeleteGameServerGroupInputDict
+from .delete_game_server_group_output import DeleteGameServerGroupOutput, DeleteGameServerGroupOutputDict
+from .delete_game_session_queue_input import DeleteGameSessionQueueInput, DeleteGameSessionQueueInputDict
+from .delete_location_input import DeleteLocationInput, DeleteLocationInputDict
+from .delete_matchmaking_configuration_input import (
+    DeleteMatchmakingConfigurationInput,
+    DeleteMatchmakingConfigurationInputDict,
+)
+from .delete_matchmaking_rule_set_input import DeleteMatchmakingRuleSetInput, DeleteMatchmakingRuleSetInputDict
+from .delete_scaling_policy_input import DeleteScalingPolicyInput, DeleteScalingPolicyInputDict
+from .delete_script_input import DeleteScriptInput, DeleteScriptInputDict
+from .delete_vpc_peering_authorization_input import (
+    DeleteVpcPeeringAuthorizationInput,
+    DeleteVpcPeeringAuthorizationInputDict,
+)
+from .delete_vpc_peering_connection_input import DeleteVpcPeeringConnectionInput, DeleteVpcPeeringConnectionInputDict
+from .deployment_configuration import DeploymentConfiguration, DeploymentConfigurationDict
+from .deployment_details import DeploymentDetails, DeploymentDetailsDict
+from .deregister_compute_input import DeregisterComputeInput, DeregisterComputeInputDict
+from .deregister_game_server_input import DeregisterGameServerInput, DeregisterGameServerInputDict
+from .describe_alias_input import DescribeAliasInput, DescribeAliasInputDict
+from .describe_alias_output import DescribeAliasOutput, DescribeAliasOutputDict
+from .describe_build_input import DescribeBuildInput, DescribeBuildInputDict
+from .describe_build_output import DescribeBuildOutput, DescribeBuildOutputDict
+from .describe_compute_input import DescribeComputeInput, DescribeComputeInputDict
+from .describe_compute_output import DescribeComputeOutput, DescribeComputeOutputDict
+from .describe_container_fleet_input import DescribeContainerFleetInput, DescribeContainerFleetInputDict
+from .describe_container_fleet_output import DescribeContainerFleetOutput, DescribeContainerFleetOutputDict
+from .describe_container_group_definition_input import (
+    DescribeContainerGroupDefinitionInput,
+    DescribeContainerGroupDefinitionInputDict,
+)
+from .describe_container_group_definition_output import (
+    DescribeContainerGroupDefinitionOutput,
+    DescribeContainerGroupDefinitionOutputDict,
+)
+from .describe_container_group_port_mappings_input import (
+    DescribeContainerGroupPortMappingsInput,
+    DescribeContainerGroupPortMappingsInputDict,
+)
+from .describe_container_group_port_mappings_output import (
+    DescribeContainerGroupPortMappingsOutput,
+    DescribeContainerGroupPortMappingsOutputDict,
+)
+from .describe_ec2_instance_limits_input import DescribeEc2InstanceLimitsInput, DescribeEc2InstanceLimitsInputDict
+from .describe_ec2_instance_limits_output import DescribeEc2InstanceLimitsOutput, DescribeEc2InstanceLimitsOutputDict
+from .describe_fleet_attributes_input import DescribeFleetAttributesInput, DescribeFleetAttributesInputDict
+from .describe_fleet_attributes_output import DescribeFleetAttributesOutput, DescribeFleetAttributesOutputDict
+from .describe_fleet_capacity_input import DescribeFleetCapacityInput, DescribeFleetCapacityInputDict
+from .describe_fleet_capacity_output import DescribeFleetCapacityOutput, DescribeFleetCapacityOutputDict
+from .describe_fleet_deployment_input import DescribeFleetDeploymentInput, DescribeFleetDeploymentInputDict
+from .describe_fleet_deployment_output import DescribeFleetDeploymentOutput, DescribeFleetDeploymentOutputDict
+from .describe_fleet_events_input import DescribeFleetEventsInput, DescribeFleetEventsInputDict
+from .describe_fleet_events_output import DescribeFleetEventsOutput, DescribeFleetEventsOutputDict
+from .describe_fleet_location_attributes_input import (
+    DescribeFleetLocationAttributesInput,
+    DescribeFleetLocationAttributesInputDict,
+)
+from .describe_fleet_location_attributes_output import (
+    DescribeFleetLocationAttributesOutput,
+    DescribeFleetLocationAttributesOutputDict,
+)
+from .describe_fleet_location_capacity_input import (
+    DescribeFleetLocationCapacityInput,
+    DescribeFleetLocationCapacityInputDict,
+)
+from .describe_fleet_location_capacity_output import (
+    DescribeFleetLocationCapacityOutput,
+    DescribeFleetLocationCapacityOutputDict,
+)
+from .describe_fleet_location_utilization_input import (
+    DescribeFleetLocationUtilizationInput,
+    DescribeFleetLocationUtilizationInputDict,
+)
+from .describe_fleet_location_utilization_output import (
+    DescribeFleetLocationUtilizationOutput,
+    DescribeFleetLocationUtilizationOutputDict,
+)
+from .describe_fleet_port_settings_input import DescribeFleetPortSettingsInput, DescribeFleetPortSettingsInputDict
+from .describe_fleet_port_settings_output import DescribeFleetPortSettingsOutput, DescribeFleetPortSettingsOutputDict
+from .describe_fleet_utilization_input import DescribeFleetUtilizationInput, DescribeFleetUtilizationInputDict
+from .describe_fleet_utilization_output import DescribeFleetUtilizationOutput, DescribeFleetUtilizationOutputDict
+from .describe_game_server_group_input import DescribeGameServerGroupInput, DescribeGameServerGroupInputDict
+from .describe_game_server_group_output import DescribeGameServerGroupOutput, DescribeGameServerGroupOutputDict
+from .describe_game_server_input import DescribeGameServerInput, DescribeGameServerInputDict
+from .describe_game_server_instances_input import DescribeGameServerInstancesInput, DescribeGameServerInstancesInputDict
+from .describe_game_server_instances_output import (
+    DescribeGameServerInstancesOutput,
+    DescribeGameServerInstancesOutputDict,
+)
+from .describe_game_server_output import DescribeGameServerOutput, DescribeGameServerOutputDict
+from .describe_game_session_details_input import DescribeGameSessionDetailsInput, DescribeGameSessionDetailsInputDict
+from .describe_game_session_details_output import DescribeGameSessionDetailsOutput, DescribeGameSessionDetailsOutputDict
+from .describe_game_session_placement_input import (
+    DescribeGameSessionPlacementInput,
+    DescribeGameSessionPlacementInputDict,
+)
+from .describe_game_session_placement_output import (
+    DescribeGameSessionPlacementOutput,
+    DescribeGameSessionPlacementOutputDict,
+)
+from .describe_game_session_queues_input import DescribeGameSessionQueuesInput, DescribeGameSessionQueuesInputDict
+from .describe_game_session_queues_output import DescribeGameSessionQueuesOutput, DescribeGameSessionQueuesOutputDict
+from .describe_game_sessions_input import DescribeGameSessionsInput, DescribeGameSessionsInputDict
+from .describe_game_sessions_output import DescribeGameSessionsOutput, DescribeGameSessionsOutputDict
+from .describe_instances_input import DescribeInstancesInput, DescribeInstancesInputDict
+from .describe_instances_output import DescribeInstancesOutput, DescribeInstancesOutputDict
+from .describe_matchmaking_configurations_input import (
+    DescribeMatchmakingConfigurationsInput,
+    DescribeMatchmakingConfigurationsInputDict,
+)
+from .describe_matchmaking_configurations_output import (
+    DescribeMatchmakingConfigurationsOutput,
+    DescribeMatchmakingConfigurationsOutputDict,
+)
+from .describe_matchmaking_input import DescribeMatchmakingInput, DescribeMatchmakingInputDict
+from .describe_matchmaking_output import DescribeMatchmakingOutput, DescribeMatchmakingOutputDict
+from .describe_matchmaking_rule_sets_input import DescribeMatchmakingRuleSetsInput, DescribeMatchmakingRuleSetsInputDict
+from .describe_matchmaking_rule_sets_output import (
+    DescribeMatchmakingRuleSetsOutput,
+    DescribeMatchmakingRuleSetsOutputDict,
+)
+from .describe_player_sessions_input import DescribePlayerSessionsInput, DescribePlayerSessionsInputDict
+from .describe_player_sessions_output import DescribePlayerSessionsOutput, DescribePlayerSessionsOutputDict
+from .describe_runtime_configuration_input import (
+    DescribeRuntimeConfigurationInput,
+    DescribeRuntimeConfigurationInputDict,
+)
+from .describe_runtime_configuration_output import (
+    DescribeRuntimeConfigurationOutput,
+    DescribeRuntimeConfigurationOutputDict,
+)
+from .describe_scaling_policies_input import DescribeScalingPoliciesInput, DescribeScalingPoliciesInputDict
+from .describe_scaling_policies_output import DescribeScalingPoliciesOutput, DescribeScalingPoliciesOutputDict
+from .describe_script_input import DescribeScriptInput, DescribeScriptInputDict
+from .describe_script_output import DescribeScriptOutput, DescribeScriptOutputDict
+from .describe_vpc_peering_authorizations_output import (
+    DescribeVpcPeeringAuthorizationsOutput,
+    DescribeVpcPeeringAuthorizationsOutputDict,
+)
+from .describe_vpc_peering_connections_input import (
+    DescribeVpcPeeringConnectionsInput,
+    DescribeVpcPeeringConnectionsInputDict,
+)
+from .describe_vpc_peering_connections_output import (
+    DescribeVpcPeeringConnectionsOutput,
+    DescribeVpcPeeringConnectionsOutputDict,
+)
+from .desired_player_session import DesiredPlayerSession, DesiredPlayerSessionDict
+from .disassociate_applications_output import DisassociateApplicationsOutput, DisassociateApplicationsOutputDict
+from .display_configuration import DisplayConfiguration, DisplayConfigurationDict
+from .ec2_instance_counts import Ec2InstanceCounts, Ec2InstanceCountsDict
+from .ec2_instance_limit import Ec2InstanceLimit, Ec2InstanceLimitDict
+from .event import Event, EventDict
+from .export_files_metadata import ExportFilesMetadata, ExportFilesMetadataDict
+from .export_files_metadata_amazon_game_lift_streamurls_api import (
+    ExportFilesMetadataAmazonGameLiftStreamurlsApi,
+    ExportFilesMetadataAmazonGameLiftStreamurlsApiDict,
+)
+from .filter_configuration import FilterConfiguration, FilterConfigurationDict
+from .fleet_attributes import FleetAttributes, FleetAttributesDict
+from .fleet_capacity import FleetCapacity, FleetCapacityDict
+from .fleet_deployment import FleetDeployment, FleetDeploymentDict
+from .fleet_utilization import FleetUtilization, FleetUtilizationDict
+from .game_property import GameProperty, GamePropertyDict
+from .game_server import GameServer, GameServerDict
+from .game_server_container_definition import GameServerContainerDefinition, GameServerContainerDefinitionDict
+from .game_server_container_definition_input import (
+    GameServerContainerDefinitionInput,
+    GameServerContainerDefinitionInputDict,
+)
+from .game_server_container_group_counts import GameServerContainerGroupCounts, GameServerContainerGroupCountsDict
+from .game_server_group import GameServerGroup, GameServerGroupDict
+from .game_server_group_auto_scaling_policy import (
+    GameServerGroupAutoScalingPolicy,
+    GameServerGroupAutoScalingPolicyDict,
+)
+from .game_server_instance import GameServerInstance, GameServerInstanceDict
+from .game_session import GameSession, GameSessionDict
+from .game_session_connection_info import GameSessionConnectionInfo, GameSessionConnectionInfoDict
+from .game_session_creation_limit_policy import GameSessionCreationLimitPolicy, GameSessionCreationLimitPolicyDict
+from .game_session_detail import GameSessionDetail, GameSessionDetailDict
+from .game_session_full_exception import GameSessionFullException, GameSessionFullExceptionDict
+from .game_session_full_exception_error import GameSessionFullExceptionError, GameSessionFullExceptionErrorDict
+from .game_session_placement import GameSessionPlacement, GameSessionPlacementDict
+from .game_session_queue import GameSessionQueue, GameSessionQueueDict
+from .game_session_queue_destination import GameSessionQueueDestination, GameSessionQueueDestinationDict
+from .game_session_queue_log_configuration import GameSessionQueueLogConfiguration, GameSessionQueueLogConfigurationDict
+from .gameliftstreams_conflict_exception import GameliftstreamsConflictException, GameliftstreamsConflictExceptionDict
+from .gameliftstreams_conflict_exception_error import (
+    GameliftstreamsConflictExceptionError,
+    GameliftstreamsConflictExceptionErrorDict,
+)
+from .gameliftstreams_list_tags_for_resource_response import (
+    GameliftstreamsListTagsForResourceResponse,
+    GameliftstreamsListTagsForResourceResponseDict,
+)
+from .gameliftstreams_location_configuration import (
+    GameliftstreamsLocationConfiguration,
+    GameliftstreamsLocationConfigurationDict,
+)
+from .gameliftstreams_location_state import GameliftstreamsLocationState, GameliftstreamsLocationStateDict
+from .get_application_output import GetApplicationOutput, GetApplicationOutputDict
+from .get_compute_access_input import GetComputeAccessInput, GetComputeAccessInputDict
+from .get_compute_access_output import GetComputeAccessOutput, GetComputeAccessOutputDict
+from .get_compute_auth_token_input import GetComputeAuthTokenInput, GetComputeAuthTokenInputDict
+from .get_compute_auth_token_output import GetComputeAuthTokenOutput, GetComputeAuthTokenOutputDict
+from .get_game_session_log_url_input import GetGameSessionLogUrlInput, GetGameSessionLogUrlInputDict
+from .get_game_session_log_url_output import GetGameSessionLogUrlOutput, GetGameSessionLogUrlOutputDict
+from .get_instance_access_input import GetInstanceAccessInput, GetInstanceAccessInputDict
+from .get_instance_access_output import GetInstanceAccessOutput, GetInstanceAccessOutputDict
+from .get_player_connection_details_input import GetPlayerConnectionDetailsInput, GetPlayerConnectionDetailsInputDict
+from .get_player_connection_details_output import GetPlayerConnectionDetailsOutput, GetPlayerConnectionDetailsOutputDict
+from .get_stream_group_output import GetStreamGroupOutput, GetStreamGroupOutputDict
+from .get_stream_session_output import GetStreamSessionOutput, GetStreamSessionOutputDict
+from .get_stream_url_output import GetStreamUrlOutput, GetStreamUrlOutputDict
+from .instance import Instance, InstanceDict
+from .instance_access import InstanceAccess, InstanceAccessDict
+from .instance_credentials import InstanceCredentials, InstanceCredentialsDict
+from .instance_definition import InstanceDefinition, InstanceDefinitionDict
+from .internal_server_exception import InternalServerException, InternalServerExceptionDict
+from .internal_server_exception_error import InternalServerExceptionError, InternalServerExceptionErrorDict
+from .internal_service_exception import InternalServiceException, InternalServiceExceptionDict
+from .internal_service_exception_error import InternalServiceExceptionError, InternalServiceExceptionErrorDict
+from .invalid_fleet_status_exception import InvalidFleetStatusException, InvalidFleetStatusExceptionDict
+from .invalid_fleet_status_exception_error import InvalidFleetStatusExceptionError, InvalidFleetStatusExceptionErrorDict
+from .invalid_game_session_status_exception import (
+    InvalidGameSessionStatusException,
+    InvalidGameSessionStatusExceptionDict,
+)
+from .invalid_game_session_status_exception_error import (
+    InvalidGameSessionStatusExceptionError,
+    InvalidGameSessionStatusExceptionErrorDict,
+)
+from .invalid_request_exception import InvalidRequestException, InvalidRequestExceptionDict
+from .invalid_request_exception_error import InvalidRequestExceptionError, InvalidRequestExceptionErrorDict
+from .ip_permission import IpPermission, IpPermissionDict
+from .launch_template_specification import LaunchTemplateSpecification, LaunchTemplateSpecificationDict
+from .linux_capabilities import LinuxCapabilities, LinuxCapabilitiesDict
+from .list_aliases_input import ListAliasesInput, ListAliasesInputDict
+from .list_aliases_output import ListAliasesOutput, ListAliasesOutputDict
+from .list_application_shader_caches_output import (
+    ListApplicationShaderCachesOutput,
+    ListApplicationShaderCachesOutputDict,
+)
+from .list_applications_output import ListApplicationsOutput, ListApplicationsOutputDict
+from .list_builds_input import ListBuildsInput, ListBuildsInputDict
+from .list_builds_output import ListBuildsOutput, ListBuildsOutputDict
+from .list_compute_input import ListComputeInput, ListComputeInputDict
+from .list_compute_output import ListComputeOutput, ListComputeOutputDict
+from .list_container_fleets_input import ListContainerFleetsInput, ListContainerFleetsInputDict
+from .list_container_fleets_output import ListContainerFleetsOutput, ListContainerFleetsOutputDict
+from .list_container_group_definition_versions_input import (
+    ListContainerGroupDefinitionVersionsInput,
+    ListContainerGroupDefinitionVersionsInputDict,
+)
+from .list_container_group_definition_versions_output import (
+    ListContainerGroupDefinitionVersionsOutput,
+    ListContainerGroupDefinitionVersionsOutputDict,
+)
+from .list_container_group_definitions_input import (
+    ListContainerGroupDefinitionsInput,
+    ListContainerGroupDefinitionsInputDict,
+)
+from .list_container_group_definitions_output import (
+    ListContainerGroupDefinitionsOutput,
+    ListContainerGroupDefinitionsOutputDict,
+)
+from .list_fleet_deployments_input import ListFleetDeploymentsInput, ListFleetDeploymentsInputDict
+from .list_fleet_deployments_output import ListFleetDeploymentsOutput, ListFleetDeploymentsOutputDict
+from .list_fleets_input import ListFleetsInput, ListFleetsInputDict
+from .list_fleets_output import ListFleetsOutput, ListFleetsOutputDict
+from .list_game_server_groups_input import ListGameServerGroupsInput, ListGameServerGroupsInputDict
+from .list_game_server_groups_output import ListGameServerGroupsOutput, ListGameServerGroupsOutputDict
+from .list_game_servers_input import ListGameServersInput, ListGameServersInputDict
+from .list_game_servers_output import ListGameServersOutput, ListGameServersOutputDict
+from .list_locations_input import ListLocationsInput, ListLocationsInputDict
+from .list_locations_output import ListLocationsOutput, ListLocationsOutputDict
+from .list_scripts_input import ListScriptsInput, ListScriptsInputDict
+from .list_scripts_output import ListScriptsOutput, ListScriptsOutputDict
+from .list_stream_groups_output import ListStreamGroupsOutput, ListStreamGroupsOutputDict
+from .list_stream_sessions_by_account_output import (
+    ListStreamSessionsByAccountOutput,
+    ListStreamSessionsByAccountOutputDict,
+)
+from .list_stream_sessions_output import ListStreamSessionsOutput, ListStreamSessionsOutputDict
+from .list_stream_urls_output import ListStreamUrlsOutput, ListStreamUrlsOutputDict
+from .list_tags_for_resource_request import ListTagsForResourceRequest, ListTagsForResourceRequestDict
+from .list_tags_for_resource_response import ListTagsForResourceResponse, ListTagsForResourceResponseDict
+from .location_attributes import LocationAttributes, LocationAttributesDict
+from .location_configuration import LocationConfiguration, LocationConfigurationDict
+from .location_model import LocationModel, LocationModelDict
+from .location_state import LocationState, LocationStateDict
+from .locational_deployment import LocationalDeployment, LocationalDeploymentDict
+from .log_configuration import LogConfiguration, LogConfigurationDict
+from .log_delivery_destination import LogDeliveryDestination, LogDeliveryDestinationDict
+from .managed_capacity_configuration import ManagedCapacityConfiguration, ManagedCapacityConfigurationDict
+from .matched_player_session import MatchedPlayerSession, MatchedPlayerSessionDict
+from .matchmaking_configuration import MatchmakingConfiguration, MatchmakingConfigurationDict
+from .matchmaking_rule_set import MatchmakingRuleSet, MatchmakingRuleSetDict
+from .matchmaking_ticket import MatchmakingTicket, MatchmakingTicketDict
+from .performance_stats_configuration import PerformanceStatsConfiguration, PerformanceStatsConfigurationDict
+from .ping_beacon import PingBeacon, PingBeaconDict
+from .placed_player_session import PlacedPlayerSession, PlacedPlayerSessionDict
+from .player import Player, PlayerDict
+from .player_connection_detail import PlayerConnectionDetail, PlayerConnectionDetailDict
+from .player_connection_endpoint import PlayerConnectionEndpoint, PlayerConnectionEndpointDict
+from .player_gateway_configuration import PlayerGatewayConfiguration, PlayerGatewayConfigurationDict
+from .player_latency import PlayerLatency, PlayerLatencyDict
+from .player_latency_policy import PlayerLatencyPolicy, PlayerLatencyPolicyDict
+from .player_session import PlayerSession, PlayerSessionDict
+from .priority_configuration import PriorityConfiguration, PriorityConfigurationDict
+from .priority_configuration_override import PriorityConfigurationOverride, PriorityConfigurationOverrideDict
+from .put_scaling_policy_input import PutScalingPolicyInput, PutScalingPolicyInputDict
+from .put_scaling_policy_output import PutScalingPolicyOutput, PutScalingPolicyOutputDict
+from .register_compute_input import RegisterComputeInput, RegisterComputeInputDict
+from .register_compute_output import RegisterComputeOutput, RegisterComputeOutputDict
+from .register_game_server_input import RegisterGameServerInput, RegisterGameServerInputDict
+from .register_game_server_output import RegisterGameServerOutput, RegisterGameServerOutputDict
+from .replication_status import ReplicationStatus, ReplicationStatusDict
+from .request_upload_credentials_input import RequestUploadCredentialsInput, RequestUploadCredentialsInputDict
+from .request_upload_credentials_output import RequestUploadCredentialsOutput, RequestUploadCredentialsOutputDict
+from .resolution import Resolution, ResolutionDict
+from .resolve_alias_input import ResolveAliasInput, ResolveAliasInputDict
+from .resolve_alias_output import ResolveAliasOutput, ResolveAliasOutputDict
+from .resource_creation_limit_policy import ResourceCreationLimitPolicy, ResourceCreationLimitPolicyDict
+from .resource_not_found_exception import ResourceNotFoundException, ResourceNotFoundExceptionDict
+from .resource_not_found_exception_error import ResourceNotFoundExceptionError, ResourceNotFoundExceptionErrorDict
+from .resume_game_server_group_input import ResumeGameServerGroupInput, ResumeGameServerGroupInputDict
+from .resume_game_server_group_output import ResumeGameServerGroupOutput, ResumeGameServerGroupOutputDict
+from .routing_strategy import RoutingStrategy, RoutingStrategyDict
+from .runtime_configuration import RuntimeConfiguration, RuntimeConfigurationDict
+from .runtime_environment import RuntimeEnvironment, RuntimeEnvironmentDict
+from .s3_location import S3Location, S3LocationDict
+from .scaling_policy import ScalingPolicy, ScalingPolicyDict
+from .script import Script, ScriptDict
+from .search_game_sessions_input import SearchGameSessionsInput, SearchGameSessionsInputDict
+from .search_game_sessions_output import SearchGameSessionsOutput, SearchGameSessionsOutputDict
+from .server_process import ServerProcess, ServerProcessDict
+from .service_quota_exceeded_exception import ServiceQuotaExceededException, ServiceQuotaExceededExceptionDict
+from .service_quota_exceeded_exception_error import (
+    ServiceQuotaExceededExceptionError,
+    ServiceQuotaExceededExceptionErrorDict,
+)
+from .shader_cache_summary import ShaderCacheSummary, ShaderCacheSummaryDict
+from .start_fleet_actions_input import StartFleetActionsInput, StartFleetActionsInputDict
+from .start_fleet_actions_output import StartFleetActionsOutput, StartFleetActionsOutputDict
+from .start_game_session_placement_input import StartGameSessionPlacementInput, StartGameSessionPlacementInputDict
+from .start_game_session_placement_output import StartGameSessionPlacementOutput, StartGameSessionPlacementOutputDict
+from .start_match_backfill_input import StartMatchBackfillInput, StartMatchBackfillInputDict
+from .start_match_backfill_output import StartMatchBackfillOutput, StartMatchBackfillOutputDict
+from .start_matchmaking_input import StartMatchmakingInput, StartMatchmakingInputDict
+from .start_matchmaking_output import StartMatchmakingOutput, StartMatchmakingOutputDict
+from .start_stream_session_output import StartStreamSessionOutput, StartStreamSessionOutputDict
+from .stop_fleet_actions_input import StopFleetActionsInput, StopFleetActionsInputDict
+from .stop_fleet_actions_output import StopFleetActionsOutput, StopFleetActionsOutputDict
+from .stop_game_session_placement_input import StopGameSessionPlacementInput, StopGameSessionPlacementInputDict
+from .stop_game_session_placement_output import StopGameSessionPlacementOutput, StopGameSessionPlacementOutputDict
+from .stop_matchmaking_input import StopMatchmakingInput, StopMatchmakingInputDict
+from .stream_group_summary import StreamGroupSummary, StreamGroupSummaryDict
+from .stream_session_access_not_ready_exception import (
+    StreamSessionAccessNotReadyException,
+    StreamSessionAccessNotReadyExceptionDict,
+)
+from .stream_session_access_not_ready_exception_error import (
+    StreamSessionAccessNotReadyExceptionError,
+    StreamSessionAccessNotReadyExceptionErrorDict,
+)
+from .stream_session_summary import StreamSessionSummary, StreamSessionSummaryDict
+from .stream_session_summary_amazon_game_lift_streamurls_api import (
+    StreamSessionSummaryAmazonGameLiftStreamurlsApi,
+    StreamSessionSummaryAmazonGameLiftStreamurlsApiDict,
+)
+from .stream_url_summary import StreamUrlSummary, StreamUrlSummaryDict
+from .streamgroups_associations_request import StreamgroupsAssociationsRequest, StreamgroupsAssociationsRequestDict
+from .streamgroups_disassociations_request import (
+    StreamgroupsDisassociationsRequest,
+    StreamgroupsDisassociationsRequestDict,
+)
+from .streamgroups_locations_request import StreamgroupsLocationsRequest, StreamgroupsLocationsRequestDict
+from .streamgroups_request import StreamgroupsRequest, StreamgroupsRequestDict
+from .streamgroups_request_update_stream_group import (
+    StreamgroupsRequestUpdateStreamGroup,
+    StreamgroupsRequestUpdateStreamGroupDict,
+)
+from .streamgroups_streamsessions_connections_request import (
+    StreamgroupsStreamsessionsConnectionsRequest,
+    StreamgroupsStreamsessionsConnectionsRequestDict,
+)
+from .streamgroups_streamsessions_exportfiles_request import (
+    StreamgroupsStreamsessionsExportfilesRequest,
+    StreamgroupsStreamsessionsExportfilesRequestDict,
+)
+from .streamgroups_streamsessions_request import (
+    StreamgroupsStreamsessionsRequest,
+    StreamgroupsStreamsessionsRequestDict,
+)
+from .streamgroups_streamurls_request import StreamgroupsStreamurlsRequest, StreamgroupsStreamurlsRequestDict
+from .streamgroups_streamurls_revoke_request import (
+    StreamgroupsStreamurlsRevokeRequest,
+    StreamgroupsStreamurlsRevokeRequestDict,
+)
+from .support_container_definition import SupportContainerDefinition, SupportContainerDefinitionDict
+from .support_container_definition_input import SupportContainerDefinitionInput, SupportContainerDefinitionInputDict
+from .suspend_game_server_group_input import SuspendGameServerGroupInput, SuspendGameServerGroupInputDict
+from .suspend_game_server_group_output import SuspendGameServerGroupOutput, SuspendGameServerGroupOutputDict
+from .tag_model import TagModel, TagModelDict
+from .tag_resource_request import TagResourceRequest, TagResourceRequestDict
+from .tags_request import TagsRequest, TagsRequestDict
+from .target_configuration import TargetConfiguration, TargetConfigurationDict
+from .target_tracking_configuration import TargetTrackingConfiguration, TargetTrackingConfigurationDict
+from .terminate_game_session_input import TerminateGameSessionInput, TerminateGameSessionInputDict
+from .terminate_game_session_output import TerminateGameSessionOutput, TerminateGameSessionOutputDict
+from .throttling_exception import ThrottlingException, ThrottlingExceptionDict
+from .throttling_exception_error import ThrottlingExceptionError, ThrottlingExceptionErrorDict
+from .udp_endpoint import UdpEndpoint, UdpEndpointDict
+from .untag_resource_request import UntagResourceRequest, UntagResourceRequestDict
+from .update_alias_input import UpdateAliasInput, UpdateAliasInputDict
+from .update_alias_output import UpdateAliasOutput, UpdateAliasOutputDict
+from .update_application_output import UpdateApplicationOutput, UpdateApplicationOutputDict
+from .update_build_input import UpdateBuildInput, UpdateBuildInputDict
+from .update_build_output import UpdateBuildOutput, UpdateBuildOutputDict
+from .update_container_fleet_input import UpdateContainerFleetInput, UpdateContainerFleetInputDict
+from .update_container_fleet_output import UpdateContainerFleetOutput, UpdateContainerFleetOutputDict
+from .update_container_group_definition_input import (
+    UpdateContainerGroupDefinitionInput,
+    UpdateContainerGroupDefinitionInputDict,
+)
+from .update_container_group_definition_output import (
+    UpdateContainerGroupDefinitionOutput,
+    UpdateContainerGroupDefinitionOutputDict,
+)
+from .update_fleet_attributes_input import UpdateFleetAttributesInput, UpdateFleetAttributesInputDict
+from .update_fleet_attributes_output import UpdateFleetAttributesOutput, UpdateFleetAttributesOutputDict
+from .update_fleet_capacity_input import UpdateFleetCapacityInput, UpdateFleetCapacityInputDict
+from .update_fleet_capacity_output import UpdateFleetCapacityOutput, UpdateFleetCapacityOutputDict
+from .update_fleet_port_settings_input import UpdateFleetPortSettingsInput, UpdateFleetPortSettingsInputDict
+from .update_fleet_port_settings_output import UpdateFleetPortSettingsOutput, UpdateFleetPortSettingsOutputDict
+from .update_game_server_group_input import UpdateGameServerGroupInput, UpdateGameServerGroupInputDict
+from .update_game_server_group_output import UpdateGameServerGroupOutput, UpdateGameServerGroupOutputDict
+from .update_game_server_input import UpdateGameServerInput, UpdateGameServerInputDict
+from .update_game_server_output import UpdateGameServerOutput, UpdateGameServerOutputDict
+from .update_game_session_input import UpdateGameSessionInput, UpdateGameSessionInputDict
+from .update_game_session_output import UpdateGameSessionOutput, UpdateGameSessionOutputDict
+from .update_game_session_queue_input import UpdateGameSessionQueueInput, UpdateGameSessionQueueInputDict
+from .update_game_session_queue_output import UpdateGameSessionQueueOutput, UpdateGameSessionQueueOutputDict
+from .update_matchmaking_configuration_input import (
+    UpdateMatchmakingConfigurationInput,
+    UpdateMatchmakingConfigurationInputDict,
+)
+from .update_matchmaking_configuration_output import (
+    UpdateMatchmakingConfigurationOutput,
+    UpdateMatchmakingConfigurationOutputDict,
+)
+from .update_runtime_configuration_input import UpdateRuntimeConfigurationInput, UpdateRuntimeConfigurationInputDict
+from .update_runtime_configuration_output import UpdateRuntimeConfigurationOutput, UpdateRuntimeConfigurationOutputDict
+from .update_script_input import UpdateScriptInput, UpdateScriptInputDict
+from .update_script_output import UpdateScriptOutput, UpdateScriptOutputDict
+from .update_stream_group_output import UpdateStreamGroupOutput, UpdateStreamGroupOutputDict
+from .validate_matchmaking_rule_set_input import ValidateMatchmakingRuleSetInput, ValidateMatchmakingRuleSetInputDict
+from .validate_matchmaking_rule_set_output import ValidateMatchmakingRuleSetOutput, ValidateMatchmakingRuleSetOutputDict
+from .validation_exception import ValidationException, ValidationExceptionDict
+from .validation_exception_error import ValidationExceptionError, ValidationExceptionErrorDict
+from .vpc_peering_authorization import VpcPeeringAuthorization, VpcPeeringAuthorizationDict
+from .vpc_peering_connection import VpcPeeringConnection, VpcPeeringConnectionDict
+from .vpc_peering_connection_status import VpcPeeringConnectionStatus, VpcPeeringConnectionStatusDict
+from .vpc_transit_configuration import VpcTransitConfiguration, VpcTransitConfigurationDict
+from .vpc_transit_configuration_response import VpcTransitConfigurationResponse, VpcTransitConfigurationResponseDict
+
+__all__ = [
+    "enums",
+    "AcceptMatchInput",
+    "AcceptMatchInputDict",
+    "AccessDeniedException",
+    "AccessDeniedExceptionDict",
+    "AccessDeniedExceptionError",
+    "AccessDeniedExceptionErrorDict",
+    "AddStreamGroupLocationsOutput",
+    "AddStreamGroupLocationsOutputDict",
+    "Alias",
+    "AliasDict",
+    "AnywhereConfiguration",
+    "AnywhereConfigurationDict",
+    "ApplicationSummary",
+    "ApplicationSummaryDict",
+    "ApplicationsRequest",
+    "ApplicationsRequestDict",
+    "ApplicationsRequestUpdateApplication",
+    "ApplicationsRequestUpdateApplicationDict",
+    "AssociateApplicationsOutput",
+    "AssociateApplicationsOutputDict",
+    "AttributeValue",
+    "AttributeValueDict",
+    "AwsCredentials",
+    "AwsCredentialsDict",
+    "Build",
+    "BuildDict",
+    "CertificateConfiguration",
+    "CertificateConfigurationDict",
+    "ClaimFilterOption",
+    "ClaimFilterOptionDict",
+    "ClaimGameServerInput",
+    "ClaimGameServerInputDict",
+    "ClaimGameServerOutput",
+    "ClaimGameServerOutputDict",
+    "Compute",
+    "ComputeDict",
+    "ConflictException",
+    "ConflictExceptionDict",
+    "ConflictExceptionError",
+    "ConflictExceptionErrorDict",
+    "ConnectionPortRange",
+    "ConnectionPortRangeDict",
+    "ContainerAttribute",
+    "ContainerAttributeDict",
+    "ContainerDependency",
+    "ContainerDependencyDict",
+    "ContainerEnvironment",
+    "ContainerEnvironmentDict",
+    "ContainerFleet",
+    "ContainerFleetDict",
+    "ContainerFleetLocationAttributes",
+    "ContainerFleetLocationAttributesDict",
+    "ContainerGroupDefinition",
+    "ContainerGroupDefinitionAmazonGameLiftOperationsApi",
+    "ContainerGroupDefinitionAmazonGameLiftOperationsApiDict",
+    "ContainerGroupDefinitionDict",
+    "ContainerGroupPortMapping",
+    "ContainerGroupPortMappingDict",
+    "ContainerHealthCheck",
+    "ContainerHealthCheckDict",
+    "ContainerIdentifier",
+    "ContainerIdentifierDict",
+    "ContainerMountPoint",
+    "ContainerMountPointDict",
+    "ContainerPortConfiguration",
+    "ContainerPortConfigurationDict",
+    "ContainerPortMapping",
+    "ContainerPortMappingDict",
+    "ContainerPortRange",
+    "ContainerPortRangeDict",
+    "CreateAliasInput",
+    "CreateAliasInputDict",
+    "CreateAliasOutput",
+    "CreateAliasOutputDict",
+    "CreateApplicationOutput",
+    "CreateApplicationOutputDict",
+    "CreateBuildInput",
+    "CreateBuildInputDict",
+    "CreateBuildOutput",
+    "CreateBuildOutputDict",
+    "CreateContainerFleetInput",
+    "CreateContainerFleetInputDict",
+    "CreateContainerFleetOutput",
+    "CreateContainerFleetOutputDict",
+    "CreateContainerGroupDefinitionInput",
+    "CreateContainerGroupDefinitionInputDict",
+    "CreateContainerGroupDefinitionOutput",
+    "CreateContainerGroupDefinitionOutputDict",
+    "CreateFleetInput",
+    "CreateFleetInputDict",
+    "CreateFleetLocationsInput",
+    "CreateFleetLocationsInputDict",
+    "CreateFleetLocationsOutput",
+    "CreateFleetLocationsOutputDict",
+    "CreateFleetOutput",
+    "CreateFleetOutputDict",
+    "CreateGameServerGroupInput",
+    "CreateGameServerGroupInputDict",
+    "CreateGameServerGroupOutput",
+    "CreateGameServerGroupOutputDict",
+    "CreateGameSessionInput",
+    "CreateGameSessionInputDict",
+    "CreateGameSessionOutput",
+    "CreateGameSessionOutputDict",
+    "CreateGameSessionQueueInput",
+    "CreateGameSessionQueueInputDict",
+    "CreateGameSessionQueueOutput",
+    "CreateGameSessionQueueOutputDict",
+    "CreateLocationInput",
+    "CreateLocationInputDict",
+    "CreateLocationOutput",
+    "CreateLocationOutputDict",
+    "CreateMatchmakingConfigurationInput",
+    "CreateMatchmakingConfigurationInputDict",
+    "CreateMatchmakingConfigurationOutput",
+    "CreateMatchmakingConfigurationOutputDict",
+    "CreateMatchmakingRuleSetInput",
+    "CreateMatchmakingRuleSetInputDict",
+    "CreateMatchmakingRuleSetOutput",
+    "CreateMatchmakingRuleSetOutputDict",
+    "CreatePlayerSessionInput",
+    "CreatePlayerSessionInputDict",
+    "CreatePlayerSessionOutput",
+    "CreatePlayerSessionOutputDict",
+    "CreatePlayerSessionsInput",
+    "CreatePlayerSessionsInputDict",
+    "CreatePlayerSessionsOutput",
+    "CreatePlayerSessionsOutputDict",
+    "CreateScriptInput",
+    "CreateScriptInputDict",
+    "CreateScriptOutput",
+    "CreateScriptOutputDict",
+    "CreateStreamGroupOutput",
+    "CreateStreamGroupOutputDict",
+    "CreateStreamSessionAdminShellOutput",
+    "CreateStreamSessionAdminShellOutputDict",
+    "CreateStreamSessionConnectionOutput",
+    "CreateStreamSessionConnectionOutputDict",
+    "CreateStreamUrlOutput",
+    "CreateStreamUrlOutputDict",
+    "CreateVpcPeeringAuthorizationInput",
+    "CreateVpcPeeringAuthorizationInputDict",
+    "CreateVpcPeeringAuthorizationOutput",
+    "CreateVpcPeeringAuthorizationOutputDict",
+    "CreateVpcPeeringConnectionInput",
+    "CreateVpcPeeringConnectionInputDict",
+    "DefaultApplication",
+    "DefaultApplicationDict",
+    "DeleteAliasInput",
+    "DeleteAliasInputDict",
+    "DeleteBuildInput",
+    "DeleteBuildInputDict",
+    "DeleteContainerFleetInput",
+    "DeleteContainerFleetInputDict",
+    "DeleteContainerGroupDefinitionInput",
+    "DeleteContainerGroupDefinitionInputDict",
+    "DeleteFleetInput",
+    "DeleteFleetInputDict",
+    "DeleteFleetLocationsInput",
+    "DeleteFleetLocationsInputDict",
+    "DeleteFleetLocationsOutput",
+    "DeleteFleetLocationsOutputDict",
+    "DeleteGameServerGroupInput",
+    "DeleteGameServerGroupInputDict",
+    "DeleteGameServerGroupOutput",
+    "DeleteGameServerGroupOutputDict",
+    "DeleteGameSessionQueueInput",
+    "DeleteGameSessionQueueInputDict",
+    "DeleteLocationInput",
+    "DeleteLocationInputDict",
+    "DeleteMatchmakingConfigurationInput",
+    "DeleteMatchmakingConfigurationInputDict",
+    "DeleteMatchmakingRuleSetInput",
+    "DeleteMatchmakingRuleSetInputDict",
+    "DeleteScalingPolicyInput",
+    "DeleteScalingPolicyInputDict",
+    "DeleteScriptInput",
+    "DeleteScriptInputDict",
+    "DeleteVpcPeeringAuthorizationInput",
+    "DeleteVpcPeeringAuthorizationInputDict",
+    "DeleteVpcPeeringConnectionInput",
+    "DeleteVpcPeeringConnectionInputDict",
+    "DeploymentConfiguration",
+    "DeploymentConfigurationDict",
+    "DeploymentDetails",
+    "DeploymentDetailsDict",
+    "DeregisterComputeInput",
+    "DeregisterComputeInputDict",
+    "DeregisterGameServerInput",
+    "DeregisterGameServerInputDict",
+    "DescribeAliasInput",
+    "DescribeAliasInputDict",
+    "DescribeAliasOutput",
+    "DescribeAliasOutputDict",
+    "DescribeBuildInput",
+    "DescribeBuildInputDict",
+    "DescribeBuildOutput",
+    "DescribeBuildOutputDict",
+    "DescribeComputeInput",
+    "DescribeComputeInputDict",
+    "DescribeComputeOutput",
+    "DescribeComputeOutputDict",
+    "DescribeContainerFleetInput",
+    "DescribeContainerFleetInputDict",
+    "DescribeContainerFleetOutput",
+    "DescribeContainerFleetOutputDict",
+    "DescribeContainerGroupDefinitionInput",
+    "DescribeContainerGroupDefinitionInputDict",
+    "DescribeContainerGroupDefinitionOutput",
+    "DescribeContainerGroupDefinitionOutputDict",
+    "DescribeContainerGroupPortMappingsInput",
+    "DescribeContainerGroupPortMappingsInputDict",
+    "DescribeContainerGroupPortMappingsOutput",
+    "DescribeContainerGroupPortMappingsOutputDict",
+    "DescribeEc2InstanceLimitsInput",
+    "DescribeEc2InstanceLimitsInputDict",
+    "DescribeEc2InstanceLimitsOutput",
+    "DescribeEc2InstanceLimitsOutputDict",
+    "DescribeFleetAttributesInput",
+    "DescribeFleetAttributesInputDict",
+    "DescribeFleetAttributesOutput",
+    "DescribeFleetAttributesOutputDict",
+    "DescribeFleetCapacityInput",
+    "DescribeFleetCapacityInputDict",
+    "DescribeFleetCapacityOutput",
+    "DescribeFleetCapacityOutputDict",
+    "DescribeFleetDeploymentInput",
+    "DescribeFleetDeploymentInputDict",
+    "DescribeFleetDeploymentOutput",
+    "DescribeFleetDeploymentOutputDict",
+    "DescribeFleetEventsInput",
+    "DescribeFleetEventsInputDict",
+    "DescribeFleetEventsOutput",
+    "DescribeFleetEventsOutputDict",
+    "DescribeFleetLocationAttributesInput",
+    "DescribeFleetLocationAttributesInputDict",
+    "DescribeFleetLocationAttributesOutput",
+    "DescribeFleetLocationAttributesOutputDict",
+    "DescribeFleetLocationCapacityInput",
+    "DescribeFleetLocationCapacityInputDict",
+    "DescribeFleetLocationCapacityOutput",
+    "DescribeFleetLocationCapacityOutputDict",
+    "DescribeFleetLocationUtilizationInput",
+    "DescribeFleetLocationUtilizationInputDict",
+    "DescribeFleetLocationUtilizationOutput",
+    "DescribeFleetLocationUtilizationOutputDict",
+    "DescribeFleetPortSettingsInput",
+    "DescribeFleetPortSettingsInputDict",
+    "DescribeFleetPortSettingsOutput",
+    "DescribeFleetPortSettingsOutputDict",
+    "DescribeFleetUtilizationInput",
+    "DescribeFleetUtilizationInputDict",
+    "DescribeFleetUtilizationOutput",
+    "DescribeFleetUtilizationOutputDict",
+    "DescribeGameServerGroupInput",
+    "DescribeGameServerGroupInputDict",
+    "DescribeGameServerGroupOutput",
+    "DescribeGameServerGroupOutputDict",
+    "DescribeGameServerInput",
+    "DescribeGameServerInputDict",
+    "DescribeGameServerInstancesInput",
+    "DescribeGameServerInstancesInputDict",
+    "DescribeGameServerInstancesOutput",
+    "DescribeGameServerInstancesOutputDict",
+    "DescribeGameServerOutput",
+    "DescribeGameServerOutputDict",
+    "DescribeGameSessionDetailsInput",
+    "DescribeGameSessionDetailsInputDict",
+    "DescribeGameSessionDetailsOutput",
+    "DescribeGameSessionDetailsOutputDict",
+    "DescribeGameSessionPlacementInput",
+    "DescribeGameSessionPlacementInputDict",
+    "DescribeGameSessionPlacementOutput",
+    "DescribeGameSessionPlacementOutputDict",
+    "DescribeGameSessionQueuesInput",
+    "DescribeGameSessionQueuesInputDict",
+    "DescribeGameSessionQueuesOutput",
+    "DescribeGameSessionQueuesOutputDict",
+    "DescribeGameSessionsInput",
+    "DescribeGameSessionsInputDict",
+    "DescribeGameSessionsOutput",
+    "DescribeGameSessionsOutputDict",
+    "DescribeInstancesInput",
+    "DescribeInstancesInputDict",
+    "DescribeInstancesOutput",
+    "DescribeInstancesOutputDict",
+    "DescribeMatchmakingConfigurationsInput",
+    "DescribeMatchmakingConfigurationsInputDict",
+    "DescribeMatchmakingConfigurationsOutput",
+    "DescribeMatchmakingConfigurationsOutputDict",
+    "DescribeMatchmakingInput",
+    "DescribeMatchmakingInputDict",
+    "DescribeMatchmakingOutput",
+    "DescribeMatchmakingOutputDict",
+    "DescribeMatchmakingRuleSetsInput",
+    "DescribeMatchmakingRuleSetsInputDict",
+    "DescribeMatchmakingRuleSetsOutput",
+    "DescribeMatchmakingRuleSetsOutputDict",
+    "DescribePlayerSessionsInput",
+    "DescribePlayerSessionsInputDict",
+    "DescribePlayerSessionsOutput",
+    "DescribePlayerSessionsOutputDict",
+    "DescribeRuntimeConfigurationInput",
+    "DescribeRuntimeConfigurationInputDict",
+    "DescribeRuntimeConfigurationOutput",
+    "DescribeRuntimeConfigurationOutputDict",
+    "DescribeScalingPoliciesInput",
+    "DescribeScalingPoliciesInputDict",
+    "DescribeScalingPoliciesOutput",
+    "DescribeScalingPoliciesOutputDict",
+    "DescribeScriptInput",
+    "DescribeScriptInputDict",
+    "DescribeScriptOutput",
+    "DescribeScriptOutputDict",
+    "DescribeVpcPeeringAuthorizationsOutput",
+    "DescribeVpcPeeringAuthorizationsOutputDict",
+    "DescribeVpcPeeringConnectionsInput",
+    "DescribeVpcPeeringConnectionsInputDict",
+    "DescribeVpcPeeringConnectionsOutput",
+    "DescribeVpcPeeringConnectionsOutputDict",
+    "DesiredPlayerSession",
+    "DesiredPlayerSessionDict",
+    "DisassociateApplicationsOutput",
+    "DisassociateApplicationsOutputDict",
+    "DisplayConfiguration",
+    "DisplayConfigurationDict",
+    "Ec2InstanceCounts",
+    "Ec2InstanceCountsDict",
+    "Ec2InstanceLimit",
+    "Ec2InstanceLimitDict",
+    "Event",
+    "EventDict",
+    "ExportFilesMetadata",
+    "ExportFilesMetadataAmazonGameLiftStreamurlsApi",
+    "ExportFilesMetadataAmazonGameLiftStreamurlsApiDict",
+    "ExportFilesMetadataDict",
+    "FilterConfiguration",
+    "FilterConfigurationDict",
+    "FleetAttributes",
+    "FleetAttributesDict",
+    "FleetCapacity",
+    "FleetCapacityDict",
+    "FleetDeployment",
+    "FleetDeploymentDict",
+    "FleetUtilization",
+    "FleetUtilizationDict",
+    "GameProperty",
+    "GamePropertyDict",
+    "GameServer",
+    "GameServerContainerDefinition",
+    "GameServerContainerDefinitionDict",
+    "GameServerContainerDefinitionInput",
+    "GameServerContainerDefinitionInputDict",
+    "GameServerContainerGroupCounts",
+    "GameServerContainerGroupCountsDict",
+    "GameServerDict",
+    "GameServerGroup",
+    "GameServerGroupAutoScalingPolicy",
+    "GameServerGroupAutoScalingPolicyDict",
+    "GameServerGroupDict",
+    "GameServerInstance",
+    "GameServerInstanceDict",
+    "GameSession",
+    "GameSessionConnectionInfo",
+    "GameSessionConnectionInfoDict",
+    "GameSessionCreationLimitPolicy",
+    "GameSessionCreationLimitPolicyDict",
+    "GameSessionDetail",
+    "GameSessionDetailDict",
+    "GameSessionDict",
+    "GameSessionFullException",
+    "GameSessionFullExceptionDict",
+    "GameSessionFullExceptionError",
+    "GameSessionFullExceptionErrorDict",
+    "GameSessionPlacement",
+    "GameSessionPlacementDict",
+    "GameSessionQueue",
+    "GameSessionQueueDestination",
+    "GameSessionQueueDestinationDict",
+    "GameSessionQueueDict",
+    "GameSessionQueueLogConfiguration",
+    "GameSessionQueueLogConfigurationDict",
+    "GameliftstreamsConflictException",
+    "GameliftstreamsConflictExceptionDict",
+    "GameliftstreamsConflictExceptionError",
+    "GameliftstreamsConflictExceptionErrorDict",
+    "GameliftstreamsListTagsForResourceResponse",
+    "GameliftstreamsListTagsForResourceResponseDict",
+    "GameliftstreamsLocationConfiguration",
+    "GameliftstreamsLocationConfigurationDict",
+    "GameliftstreamsLocationState",
+    "GameliftstreamsLocationStateDict",
+    "GetApplicationOutput",
+    "GetApplicationOutputDict",
+    "GetComputeAccessInput",
+    "GetComputeAccessInputDict",
+    "GetComputeAccessOutput",
+    "GetComputeAccessOutputDict",
+    "GetComputeAuthTokenInput",
+    "GetComputeAuthTokenInputDict",
+    "GetComputeAuthTokenOutput",
+    "GetComputeAuthTokenOutputDict",
+    "GetGameSessionLogUrlInput",
+    "GetGameSessionLogUrlInputDict",
+    "GetGameSessionLogUrlOutput",
+    "GetGameSessionLogUrlOutputDict",
+    "GetInstanceAccessInput",
+    "GetInstanceAccessInputDict",
+    "GetInstanceAccessOutput",
+    "GetInstanceAccessOutputDict",
+    "GetPlayerConnectionDetailsInput",
+    "GetPlayerConnectionDetailsInputDict",
+    "GetPlayerConnectionDetailsOutput",
+    "GetPlayerConnectionDetailsOutputDict",
+    "GetStreamGroupOutput",
+    "GetStreamGroupOutputDict",
+    "GetStreamSessionOutput",
+    "GetStreamSessionOutputDict",
+    "GetStreamUrlOutput",
+    "GetStreamUrlOutputDict",
+    "Instance",
+    "InstanceAccess",
+    "InstanceAccessDict",
+    "InstanceCredentials",
+    "InstanceCredentialsDict",
+    "InstanceDefinition",
+    "InstanceDefinitionDict",
+    "InstanceDict",
+    "InternalServerException",
+    "InternalServerExceptionDict",
+    "InternalServerExceptionError",
+    "InternalServerExceptionErrorDict",
+    "InternalServiceException",
+    "InternalServiceExceptionDict",
+    "InternalServiceExceptionError",
+    "InternalServiceExceptionErrorDict",
+    "InvalidFleetStatusException",
+    "InvalidFleetStatusExceptionDict",
+    "InvalidFleetStatusExceptionError",
+    "InvalidFleetStatusExceptionErrorDict",
+    "InvalidGameSessionStatusException",
+    "InvalidGameSessionStatusExceptionDict",
+    "InvalidGameSessionStatusExceptionError",
+    "InvalidGameSessionStatusExceptionErrorDict",
+    "InvalidRequestException",
+    "InvalidRequestExceptionDict",
+    "InvalidRequestExceptionError",
+    "InvalidRequestExceptionErrorDict",
+    "IpPermission",
+    "IpPermissionDict",
+    "LaunchTemplateSpecification",
+    "LaunchTemplateSpecificationDict",
+    "LinuxCapabilities",
+    "LinuxCapabilitiesDict",
+    "ListAliasesInput",
+    "ListAliasesInputDict",
+    "ListAliasesOutput",
+    "ListAliasesOutputDict",
+    "ListApplicationShaderCachesOutput",
+    "ListApplicationShaderCachesOutputDict",
+    "ListApplicationsOutput",
+    "ListApplicationsOutputDict",
+    "ListBuildsInput",
+    "ListBuildsInputDict",
+    "ListBuildsOutput",
+    "ListBuildsOutputDict",
+    "ListComputeInput",
+    "ListComputeInputDict",
+    "ListComputeOutput",
+    "ListComputeOutputDict",
+    "ListContainerFleetsInput",
+    "ListContainerFleetsInputDict",
+    "ListContainerFleetsOutput",
+    "ListContainerFleetsOutputDict",
+    "ListContainerGroupDefinitionVersionsInput",
+    "ListContainerGroupDefinitionVersionsInputDict",
+    "ListContainerGroupDefinitionVersionsOutput",
+    "ListContainerGroupDefinitionVersionsOutputDict",
+    "ListContainerGroupDefinitionsInput",
+    "ListContainerGroupDefinitionsInputDict",
+    "ListContainerGroupDefinitionsOutput",
+    "ListContainerGroupDefinitionsOutputDict",
+    "ListFleetDeploymentsInput",
+    "ListFleetDeploymentsInputDict",
+    "ListFleetDeploymentsOutput",
+    "ListFleetDeploymentsOutputDict",
+    "ListFleetsInput",
+    "ListFleetsInputDict",
+    "ListFleetsOutput",
+    "ListFleetsOutputDict",
+    "ListGameServerGroupsInput",
+    "ListGameServerGroupsInputDict",
+    "ListGameServerGroupsOutput",
+    "ListGameServerGroupsOutputDict",
+    "ListGameServersInput",
+    "ListGameServersInputDict",
+    "ListGameServersOutput",
+    "ListGameServersOutputDict",
+    "ListLocationsInput",
+    "ListLocationsInputDict",
+    "ListLocationsOutput",
+    "ListLocationsOutputDict",
+    "ListScriptsInput",
+    "ListScriptsInputDict",
+    "ListScriptsOutput",
+    "ListScriptsOutputDict",
+    "ListStreamGroupsOutput",
+    "ListStreamGroupsOutputDict",
+    "ListStreamSessionsByAccountOutput",
+    "ListStreamSessionsByAccountOutputDict",
+    "ListStreamSessionsOutput",
+    "ListStreamSessionsOutputDict",
+    "ListStreamUrlsOutput",
+    "ListStreamUrlsOutputDict",
+    "ListTagsForResourceRequest",
+    "ListTagsForResourceRequestDict",
+    "ListTagsForResourceResponse",
+    "ListTagsForResourceResponseDict",
+    "LocationAttributes",
+    "LocationAttributesDict",
+    "LocationConfiguration",
+    "LocationConfigurationDict",
+    "LocationModel",
+    "LocationModelDict",
+    "LocationState",
+    "LocationStateDict",
+    "LocationalDeployment",
+    "LocationalDeploymentDict",
+    "LogConfiguration",
+    "LogConfigurationDict",
+    "LogDeliveryDestination",
+    "LogDeliveryDestinationDict",
+    "ManagedCapacityConfiguration",
+    "ManagedCapacityConfigurationDict",
+    "MatchedPlayerSession",
+    "MatchedPlayerSessionDict",
+    "MatchmakingConfiguration",
+    "MatchmakingConfigurationDict",
+    "MatchmakingRuleSet",
+    "MatchmakingRuleSetDict",
+    "MatchmakingTicket",
+    "MatchmakingTicketDict",
+    "PerformanceStatsConfiguration",
+    "PerformanceStatsConfigurationDict",
+    "PingBeacon",
+    "PingBeaconDict",
+    "PlacedPlayerSession",
+    "PlacedPlayerSessionDict",
+    "Player",
+    "PlayerConnectionDetail",
+    "PlayerConnectionDetailDict",
+    "PlayerConnectionEndpoint",
+    "PlayerConnectionEndpointDict",
+    "PlayerDict",
+    "PlayerGatewayConfiguration",
+    "PlayerGatewayConfigurationDict",
+    "PlayerLatency",
+    "PlayerLatencyDict",
+    "PlayerLatencyPolicy",
+    "PlayerLatencyPolicyDict",
+    "PlayerSession",
+    "PlayerSessionDict",
+    "PriorityConfiguration",
+    "PriorityConfigurationDict",
+    "PriorityConfigurationOverride",
+    "PriorityConfigurationOverrideDict",
+    "PutScalingPolicyInput",
+    "PutScalingPolicyInputDict",
+    "PutScalingPolicyOutput",
+    "PutScalingPolicyOutputDict",
+    "RegisterComputeInput",
+    "RegisterComputeInputDict",
+    "RegisterComputeOutput",
+    "RegisterComputeOutputDict",
+    "RegisterGameServerInput",
+    "RegisterGameServerInputDict",
+    "RegisterGameServerOutput",
+    "RegisterGameServerOutputDict",
+    "ReplicationStatus",
+    "ReplicationStatusDict",
+    "RequestUploadCredentialsInput",
+    "RequestUploadCredentialsInputDict",
+    "RequestUploadCredentialsOutput",
+    "RequestUploadCredentialsOutputDict",
+    "Resolution",
+    "ResolutionDict",
+    "ResolveAliasInput",
+    "ResolveAliasInputDict",
+    "ResolveAliasOutput",
+    "ResolveAliasOutputDict",
+    "ResourceCreationLimitPolicy",
+    "ResourceCreationLimitPolicyDict",
+    "ResourceNotFoundException",
+    "ResourceNotFoundExceptionDict",
+    "ResourceNotFoundExceptionError",
+    "ResourceNotFoundExceptionErrorDict",
+    "ResumeGameServerGroupInput",
+    "ResumeGameServerGroupInputDict",
+    "ResumeGameServerGroupOutput",
+    "ResumeGameServerGroupOutputDict",
+    "RoutingStrategy",
+    "RoutingStrategyDict",
+    "RuntimeConfiguration",
+    "RuntimeConfigurationDict",
+    "RuntimeEnvironment",
+    "RuntimeEnvironmentDict",
+    "S3Location",
+    "S3LocationDict",
+    "ScalingPolicy",
+    "ScalingPolicyDict",
+    "Script",
+    "ScriptDict",
+    "SearchGameSessionsInput",
+    "SearchGameSessionsInputDict",
+    "SearchGameSessionsOutput",
+    "SearchGameSessionsOutputDict",
+    "ServerProcess",
+    "ServerProcessDict",
+    "ServiceQuotaExceededException",
+    "ServiceQuotaExceededExceptionDict",
+    "ServiceQuotaExceededExceptionError",
+    "ServiceQuotaExceededExceptionErrorDict",
+    "ShaderCacheSummary",
+    "ShaderCacheSummaryDict",
+    "StartFleetActionsInput",
+    "StartFleetActionsInputDict",
+    "StartFleetActionsOutput",
+    "StartFleetActionsOutputDict",
+    "StartGameSessionPlacementInput",
+    "StartGameSessionPlacementInputDict",
+    "StartGameSessionPlacementOutput",
+    "StartGameSessionPlacementOutputDict",
+    "StartMatchBackfillInput",
+    "StartMatchBackfillInputDict",
+    "StartMatchBackfillOutput",
+    "StartMatchBackfillOutputDict",
+    "StartMatchmakingInput",
+    "StartMatchmakingInputDict",
+    "StartMatchmakingOutput",
+    "StartMatchmakingOutputDict",
+    "StartStreamSessionOutput",
+    "StartStreamSessionOutputDict",
+    "StopFleetActionsInput",
+    "StopFleetActionsInputDict",
+    "StopFleetActionsOutput",
+    "StopFleetActionsOutputDict",
+    "StopGameSessionPlacementInput",
+    "StopGameSessionPlacementInputDict",
+    "StopGameSessionPlacementOutput",
+    "StopGameSessionPlacementOutputDict",
+    "StopMatchmakingInput",
+    "StopMatchmakingInputDict",
+    "StreamGroupSummary",
+    "StreamGroupSummaryDict",
+    "StreamSessionAccessNotReadyException",
+    "StreamSessionAccessNotReadyExceptionDict",
+    "StreamSessionAccessNotReadyExceptionError",
+    "StreamSessionAccessNotReadyExceptionErrorDict",
+    "StreamSessionSummary",
+    "StreamSessionSummaryAmazonGameLiftStreamurlsApi",
+    "StreamSessionSummaryAmazonGameLiftStreamurlsApiDict",
+    "StreamSessionSummaryDict",
+    "StreamUrlSummary",
+    "StreamUrlSummaryDict",
+    "StreamgroupsAssociationsRequest",
+    "StreamgroupsAssociationsRequestDict",
+    "StreamgroupsDisassociationsRequest",
+    "StreamgroupsDisassociationsRequestDict",
+    "StreamgroupsLocationsRequest",
+    "StreamgroupsLocationsRequestDict",
+    "StreamgroupsRequest",
+    "StreamgroupsRequestDict",
+    "StreamgroupsRequestUpdateStreamGroup",
+    "StreamgroupsRequestUpdateStreamGroupDict",
+    "StreamgroupsStreamsessionsConnectionsRequest",
+    "StreamgroupsStreamsessionsConnectionsRequestDict",
+    "StreamgroupsStreamsessionsExportfilesRequest",
+    "StreamgroupsStreamsessionsExportfilesRequestDict",
+    "StreamgroupsStreamsessionsRequest",
+    "StreamgroupsStreamsessionsRequestDict",
+    "StreamgroupsStreamurlsRequest",
+    "StreamgroupsStreamurlsRequestDict",
+    "StreamgroupsStreamurlsRevokeRequest",
+    "StreamgroupsStreamurlsRevokeRequestDict",
+    "SupportContainerDefinition",
+    "SupportContainerDefinitionDict",
+    "SupportContainerDefinitionInput",
+    "SupportContainerDefinitionInputDict",
+    "SuspendGameServerGroupInput",
+    "SuspendGameServerGroupInputDict",
+    "SuspendGameServerGroupOutput",
+    "SuspendGameServerGroupOutputDict",
+    "TagModel",
+    "TagModelDict",
+    "TagResourceRequest",
+    "TagResourceRequestDict",
+    "TagsRequest",
+    "TagsRequestDict",
+    "TargetConfiguration",
+    "TargetConfigurationDict",
+    "TargetTrackingConfiguration",
+    "TargetTrackingConfigurationDict",
+    "TerminateGameSessionInput",
+    "TerminateGameSessionInputDict",
+    "TerminateGameSessionOutput",
+    "TerminateGameSessionOutputDict",
+    "ThrottlingException",
+    "ThrottlingExceptionDict",
+    "ThrottlingExceptionError",
+    "ThrottlingExceptionErrorDict",
+    "UdpEndpoint",
+    "UdpEndpointDict",
+    "UntagResourceRequest",
+    "UntagResourceRequestDict",
+    "UpdateAliasInput",
+    "UpdateAliasInputDict",
+    "UpdateAliasOutput",
+    "UpdateAliasOutputDict",
+    "UpdateApplicationOutput",
+    "UpdateApplicationOutputDict",
+    "UpdateBuildInput",
+    "UpdateBuildInputDict",
+    "UpdateBuildOutput",
+    "UpdateBuildOutputDict",
+    "UpdateContainerFleetInput",
+    "UpdateContainerFleetInputDict",
+    "UpdateContainerFleetOutput",
+    "UpdateContainerFleetOutputDict",
+    "UpdateContainerGroupDefinitionInput",
+    "UpdateContainerGroupDefinitionInputDict",
+    "UpdateContainerGroupDefinitionOutput",
+    "UpdateContainerGroupDefinitionOutputDict",
+    "UpdateFleetAttributesInput",
+    "UpdateFleetAttributesInputDict",
+    "UpdateFleetAttributesOutput",
+    "UpdateFleetAttributesOutputDict",
+    "UpdateFleetCapacityInput",
+    "UpdateFleetCapacityInputDict",
+    "UpdateFleetCapacityOutput",
+    "UpdateFleetCapacityOutputDict",
+    "UpdateFleetPortSettingsInput",
+    "UpdateFleetPortSettingsInputDict",
+    "UpdateFleetPortSettingsOutput",
+    "UpdateFleetPortSettingsOutputDict",
+    "UpdateGameServerGroupInput",
+    "UpdateGameServerGroupInputDict",
+    "UpdateGameServerGroupOutput",
+    "UpdateGameServerGroupOutputDict",
+    "UpdateGameServerInput",
+    "UpdateGameServerInputDict",
+    "UpdateGameServerOutput",
+    "UpdateGameServerOutputDict",
+    "UpdateGameSessionInput",
+    "UpdateGameSessionInputDict",
+    "UpdateGameSessionOutput",
+    "UpdateGameSessionOutputDict",
+    "UpdateGameSessionQueueInput",
+    "UpdateGameSessionQueueInputDict",
+    "UpdateGameSessionQueueOutput",
+    "UpdateGameSessionQueueOutputDict",
+    "UpdateMatchmakingConfigurationInput",
+    "UpdateMatchmakingConfigurationInputDict",
+    "UpdateMatchmakingConfigurationOutput",
+    "UpdateMatchmakingConfigurationOutputDict",
+    "UpdateRuntimeConfigurationInput",
+    "UpdateRuntimeConfigurationInputDict",
+    "UpdateRuntimeConfigurationOutput",
+    "UpdateRuntimeConfigurationOutputDict",
+    "UpdateScriptInput",
+    "UpdateScriptInputDict",
+    "UpdateScriptOutput",
+    "UpdateScriptOutputDict",
+    "UpdateStreamGroupOutput",
+    "UpdateStreamGroupOutputDict",
+    "ValidateMatchmakingRuleSetInput",
+    "ValidateMatchmakingRuleSetInputDict",
+    "ValidateMatchmakingRuleSetOutput",
+    "ValidateMatchmakingRuleSetOutputDict",
+    "ValidationException",
+    "ValidationExceptionDict",
+    "ValidationExceptionError",
+    "ValidationExceptionErrorDict",
+    "VpcPeeringAuthorization",
+    "VpcPeeringAuthorizationDict",
+    "VpcPeeringConnection",
+    "VpcPeeringConnectionDict",
+    "VpcPeeringConnectionStatus",
+    "VpcPeeringConnectionStatusDict",
+    "VpcTransitConfiguration",
+    "VpcTransitConfigurationDict",
+    "VpcTransitConfigurationResponse",
+    "VpcTransitConfigurationResponseDict",
+]
